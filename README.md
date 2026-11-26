@@ -1,6 +1,6 @@
-# Faecal Sludge Haulage in Greater Kampala (GKMA)
+# Faecal Sludge Haulage in Greater Kampala Metropolitan Area (GKMA)
 
-**Re-evaluating 2015 emptying trips on the real road network under current and planned treatment-plant scenarios**
+**Re-evaluating 2015 emptying trips using real road network under current and planned treatment-plant scenarios**
 
 [Key findings](#key-findings) · [Scenarios](#scenarios) · [Results tables](#results) · [Bypass analysis](#bypass) · [How to reproduce](#reproduce) · [Data & citation](#data-citation) · [License](#license)
 
