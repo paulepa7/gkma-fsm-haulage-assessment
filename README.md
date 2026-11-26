@@ -236,9 +236,8 @@ https://github.com/openwashdata/fslogisticskampala
 If you use the code, tables or derived results, please cite both the original paper and this repository:
 
 ```
-[Your name / organisation] (2026). Faecal sludge haulage in Greater Kampala:
-re-evaluation of 2015 trips on the OSM road network under five FSTP scenarios.
-https://github.com/[your-username]/gkma-fsm-haulage
+Edwin Paul Kyabaggu (2026). Road-network analysis of faecal sludge haulage in Greater Kampala: comparing observed 2015 trips with alternative treatment plant configurations.
+https://github.com/paulepa7/gkma-fsm-haulage
 ```
 
 (Replace the placeholder once the repo is published.)
