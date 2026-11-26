@@ -19,7 +19,7 @@ This repository re-runs the same trips on the **actual OpenStreetMap drivable ne
 - Fleet vehicle-kilometres (VKT) and estimated haulage cost under five plant configurations, from the observed 2015 pattern to a 2030 master-plan footprint
 
 **5,509** cleaned trips retained  
-**5 scenarios** (observed → optimal existing plants → 2030 plan)  
+**5 scenarios** (observed → optimal existing plants → 2030 masterplan)  
 **Up to 41 %** reduction in fleet VKT under the fullest plant set  
 
 The original GPS data are openly available (CC-BY) via the [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) package and the supplementary materials of the 2017 paper.
