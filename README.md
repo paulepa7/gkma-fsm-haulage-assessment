@@ -28,7 +28,7 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 
 ## Key findings
 
-| Metric | A1 (observed) | A2 (Routed to nearest plant) | B (Schoebitz et al. future vision) | C (2026 footprint) | D (2030 masterplan) |
+| Metric | A1 (observed) | A2 (Routed to nearest plant) | B (Schoebitz et al. (2017) future vision) | C (2026 footprint) | D (2030 masterplan) |
 |--------|---------------|-----------------------|----------------------|--------------------|---------------------|
 | Mean road distance (km) | 8.21 | 6.90 | 5.26 | 5.74 | **4.83** |
 | Median road distance (km) | 7.05 | 5.90 | 4.42 | 4.82 | **4.39** |
