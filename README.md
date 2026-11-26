@@ -240,7 +240,6 @@ Edwin Paul Kyabaggu (2026). Road-network analysis of faecal sludge haulage in Gr
 https://github.com/paulepa7/gkma-fsm-haulage
 ```
 
-(Replace the placeholder once the repo is published.)
 
 ### Cost parameters used
 
@@ -252,7 +251,6 @@ https://github.com/paulepa7/gkma-fsm-haulage
 | Other operating cost        | 1,500 UGX / km |
 | Exchange rate               | 3,700 UGX / USD|
 
-These are illustrative defaults; edit them at the top of the script.
 
 ---
 
