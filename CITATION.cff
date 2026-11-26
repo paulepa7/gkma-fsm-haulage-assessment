@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "Faecal sludge haulage in Greater Kampala: re-evaluation of 2015 trips on the OSM road network"
+authors:
+  - family-names: "[Your family name]"
+    given-names: "[Your given names]"
+    orcid: "[optional]"
+date-released: "2026-11-24"
+version: "1.0.0"
+url: "https://github.com/[your-username]/gkma-fsm-haulage"
+license: MIT
+references:
+  - type: article
+    authors:
+      - family-names: Schoebitz
+        given-names: Lars
+      - family-names: Bischoff
+        given-names: Fabian
+      - family-names: Lohri
+        given-names: Christian Riuji
+      - family-names: Niwagaba
+        given-names: Charles B.
+      - family-names: Siber
+        given-names: Rosi
+      - family-names: Strande
+        given-names: Linda
+    title: "GIS analysis and optimisation of faecal sludge logistics at city-wide scale in Kampala, Uganda"
+    year: 2017
+    journal: "Sustainability"
+    volume: 9
+    issue: 2
+    doi: "10.3390/su9020194"

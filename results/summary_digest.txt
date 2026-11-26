@@ -1,0 +1,237 @@
+
+=== CLEANING ===
+reason
+beyond GKMA study bounds (lat (0.05, 0.65), lon (32.35, 32.95))    144
+
+=== SCENARIO TABLE ===
+Scenario                          A1            A2             B             C            D
+N trips                         5509          5509          5509          5509         5509
+Linear mean km                  6.53          5.44          4.13          4.55         3.75
+Linear median km                5.49          4.56          3.33          3.74          3.3
+Road mean km                    8.21           6.9          5.26          5.74         4.83
+Road median km                  7.05           5.9          4.42          4.82         4.39
+Road Q1 km                      4.79          4.35          2.88          3.43         2.87
+Road Q3 km                      9.89          7.96           6.2          6.53         6.07
+Road IQR km                      5.1          3.61          3.33           3.1          3.2
+Mean circuity                   1.36          1.37          1.36          1.34         1.36
+Median circuity                 1.27          1.29          1.28          1.25         1.28
+Mean drive min                 15.47          13.3         11.77         12.01        11.25
+Median drive min               13.33         11.61         10.09         10.39        10.03
+Mean drive min x1.5             23.2         19.94         17.66         18.02        16.88
+Mean drive min x2.0            30.93         26.59         23.54         24.02         22.5
+Fleet VKT one-way km        45232.51      38042.38      29007.11      31642.96     26616.64
+Fleet VKT round-trip km     90465.02      76084.76      58014.23      63285.92     53233.27
+VKT % vs A1                      0.0         -15.9        -35.87        -30.04       -41.16
+VKT % vs A2                     18.9           0.0        -23.75        -16.82       -30.03
+Est. haulage cost UGX    267414613.3  224906540.35  171490053.72  187073194.16  157357556.7
+Est. haulage cost USD       72274.22      60785.55      46348.66      50560.32     42529.07
+Share % Lubigi                 60.99         35.72         21.78         21.26        21.26
+Share % Bugolobi               39.01         64.28         26.99          46.9        26.99
+Share % Nalukolongo              0.0           0.0         30.62         30.62        27.92
+Share % Kinawataka               0.0           0.0          20.6           0.0        18.37
+Share % Busukuma                 0.0           0.0           0.0          1.22         1.16
+Share % Kajjansi                 0.0           0.0           0.0           0.0          2.7
+Share % Mukono-Katikolo          0.0           0.0           0.0           0.0          1.6
+
+=== BYPASS (A1 vs A2) ===
+Recorded plant  Trips  Bypassed  Bypass rate %  Mean excess km (bypassed)  Total excess km  Mean excess min (bypassed)
+           All   5509      2080          37.76                       3.46          7190.13                        5.75
+        Lubigi   3360      1736          51.67                       3.61          6274.46                        5.74
+      Bugolobi   2149       344          16.01                       2.66           915.68                        5.81
+
+=== DISTANCE, TIME & CIRCUITY DISTRIBUTIONS ===
+scen  p10_km  p90_km  max_km  %>10km  %<5km  circ_p90  %circ>1.5  %circ>2  ratio_of_means  p90_min
+  A1    3.05   14.38   45.98   24.61  27.21      1.66      18.03     3.07            1.26    26.54
+  A2    2.81   10.77   45.98   12.58  36.27      1.72      20.33     3.47            1.27    20.98
+   B    1.89    8.86   41.74    7.30  62.82      1.74      22.98     3.79            1.27    20.10
+   C    2.12    9.83   36.90    9.69  54.46      1.74      21.13     3.65            1.26    20.39
+   D    1.89    8.24   36.90    4.39  64.08      1.74      22.97     3.81            1.29    18.89
+
+=== PER-FSTP CATCHMENT STATS ===
+
+[A1]
+          trips  mean_km  median_km  mean_circ  mean_min       vkt  share_%
+fstp                                                                       
+Lubigi     3360     8.82       7.59       1.37     15.85  29630.52    60.99
+Bugolobi   2149     7.26       5.91       1.33     14.86  15602.00    39.01
+
+[A2]
+          trips  mean_km  median_km  mean_circ  mean_min       vkt  share_%
+fstp                                                                       
+Bugolobi   3541     7.32       6.06       1.31     14.45  25923.62    64.28
+Lubigi     1968     6.16       5.46       1.48     11.22  12118.80    35.72
+
+[B]
+             trips  mean_km  median_km  mean_circ  mean_min      vkt  share_%
+fstp                                                                         
+Nalukolongo   1687     5.68       4.44       1.12     11.98  9579.95    30.62
+Bugolobi      1487     4.90       4.79       1.45     11.09  7290.40    26.99
+Lubigi        1200     4.91       4.10       1.60      9.17  5894.97    21.78
+Kinawataka    1135     5.50       3.99       1.32     15.10  6241.79    20.60
+
+[C]
+             trips  mean_km  median_km  mean_circ  mean_min       vkt  share_%
+fstp                                                                          
+Bugolobi      2584     6.10       5.28       1.36     12.89  15754.96    46.91
+Nalukolongo   1687     5.68       4.44       1.12     11.98   9579.95    30.62
+Lubigi        1171     4.48       4.05       1.61      8.30   5247.08    21.26
+Busukuma        67    15.83      12.58       1.19     44.03   1060.91     1.22
+
+[D]
+                 trips  mean_km  median_km  mean_circ  mean_min      vkt  share_%
+fstp                                                                             
+Nalukolongo       1538     4.47       4.16       1.12     10.21  6874.93    27.92
+Bugolobi          1487     4.90       4.79       1.45     11.09  7290.40    26.99
+Lubigi            1171     4.48       4.05       1.61      8.30  5247.08    21.26
+Kinawataka        1012     4.04       3.60       1.33     12.50  4084.60    18.37
+Kajjansi           149     8.56       7.27       1.20     15.70  1275.57     2.70
+Mukono-Katikolo     88     9.46       8.48       1.08     25.84   832.40     1.60
+Busukuma            64    15.81      11.45       1.18     43.77  1011.63     1.16
+
+=== TRIP REASSIGNMENT FROM A1 (row % of trips recorded at each plant) ===
+
+A1 -> A2
+fstp      Bugolobi  Lubigi
+fstp                      
+Bugolobi      84.0    16.0
+Lubigi        51.7    48.3
+
+A1 -> B
+fstp      Bugolobi  Kinawataka  Lubigi  Nalukolongo
+fstp                                               
+Bugolobi      36.5        39.2    11.3         13.0
+Lubigi        20.9         8.7    28.5         41.9
+
+A1 -> C
+fstp      Bugolobi  Busukuma  Lubigi  Nalukolongo
+fstp                                             
+Bugolobi      74.9       1.6    10.5         13.0
+Lubigi        29.0       1.0    28.2         41.9
+
+A1 -> D
+fstp      Bugolobi  Busukuma  Kajjansi  Kinawataka  Lubigi  Mukono-Katikolo  Nalukolongo
+fstp                                                                                    
+Bugolobi      36.5       1.5       2.3        35.3    10.5              3.3         10.7
+Lubigi        20.9       1.0       3.0         7.6    28.2              0.5         38.9
+
+=== PER-TRIP SAVING vs A1 ===
+A2: improved 37.7% of trips | mean saving among improved 3.46 km | mean saving all 1.31 km | median 0.00 | p90 4.67 | mean minutes saved 2.17
+B: improved 67.1% of trips | mean saving among improved 4.39 km | mean saving all 2.95 km | median 2.50 | p90 6.23 | mean minutes saved 3.70
+C: improved 53.0% of trips | mean saving among improved 4.65 km | mean saving all 2.47 km | median 1.06 | p90 6.24 | mean minutes saved 3.45
+D: improved 67.3% of trips | mean saving among improved 5.02 km | mean saving all 3.38 km | median 2.56 | p90 8.21 | mean minutes saved 4.21
+
+=== ORIGIN: INSIDE KAMPALA vs OUTSIDE ===
+inside Kampala: 75.4% (4153 trips); outside: 1356
+[A1]
+                trips  mean_km  mean_circ
+inside_kampala                           
+False            1356    12.77       1.29
+True             4153     6.72       1.38
+[A2]
+                trips  mean_km  mean_circ
+inside_kampala                           
+False            1356    11.35        1.3
+True             4153     5.45        1.4
+[B]
+                trips  mean_km  mean_circ
+inside_kampala                           
+False            1356     8.49       1.32
+True             4153     4.21       1.37
+[C]
+                trips  mean_km  mean_circ
+inside_kampala                           
+False            1356     9.57       1.28
+True             4153     4.49       1.36
+[D]
+                trips  mean_km  mean_circ
+inside_kampala                           
+False            1356     6.73       1.32
+True             4153     4.21       1.37
+
+=== ROUTE EXAMPLES ===
+
+[A1]
+    fstp  pickup_no  road_km  path_km  lin_km  circuity  road_min  snap_km
+  Lubigi          1     3.91     3.91    2.59      1.51      7.40     0.05
+  Lubigi          2     6.97     6.97    5.84      1.19     14.23     0.05
+  Lubigi          3     9.03     9.03    7.43      1.22     18.62     0.02
+  Lubigi          4    14.54    14.54   11.24      1.29     19.49     0.04
+Bugolobi          1     3.44     3.44    2.52      1.36      7.92     0.01
+Bugolobi          2     5.41     5.41    3.52      1.54     11.34     0.05
+Bugolobi          3     7.12     7.12    6.66      1.07     14.39     0.15
+Bugolobi          4    11.45    11.45   10.08      1.14     20.19     0.06
+
+[B]
+       fstp  pickup_no  road_km  path_km  lin_km  circuity  road_min  snap_km
+     Lubigi          1     2.67     2.67    0.70      3.82      7.86     0.02
+     Lubigi          2     3.70     3.70    1.80      2.05      5.34     0.05
+     Lubigi          3     4.86     4.86    4.38      1.11      8.32     0.02
+     Lubigi          4     7.49     7.49    4.97      1.51     13.50     0.06
+   Bugolobi          1     2.09     2.09    1.24      1.68      4.12     0.00
+   Bugolobi          2     4.49     4.49    4.05      1.11      7.41     0.06
+   Bugolobi          3     5.40     5.40    3.63      1.49     14.40     0.04
+   Bugolobi          4     8.47     8.47    5.92      1.43     20.36     0.01
+Nalukolongo          1     2.10     2.10    2.20      0.96      3.91     0.10
+Nalukolongo          2     3.75     3.75    3.32      1.13      9.65     0.00
+Nalukolongo          3     5.11     5.11    3.65      1.40     12.81     0.04
+Nalukolongo          4     8.62     8.62    7.65      1.13     21.81     0.03
+ Kinawataka          1     2.22     2.22    1.49      1.50      8.82     0.03
+ Kinawataka          2     3.29     3.29    2.70      1.22     11.88     0.02
+ Kinawataka          3     4.60     4.60    3.87      1.19     14.83     0.06
+ Kinawataka          4     9.30     9.30    7.17      1.30     28.69     0.00
+
+=== TIMING & VEHICLE PATTERNS OF BYPASS ===
+date range: 2015-03-30 00:00:00 to 2015-06-25 00:00:00
+
+Bypass by hour:
+      trips  bypass_pct
+hour                   
+3        33        42.4
+4       166        43.4
+5       299        36.5
+6       402        32.8
+7       486        39.9
+8       521        36.9
+9       539        33.0
+10      527        36.8
+11      584        37.2
+12      498        41.2
+13      461        37.3
+14      397        41.6
+15      344        39.2
+16      193        39.9
+17       50        38.0
+18        9        55.6
+
+Bypass by weekday:
+           trips  bypass_pct
+weekday                     
+Friday       728        37.6
+Monday       838        37.7
+Saturday     693        46.0
+Sunday       819        42.0
+Thursday     831        32.6
+Tuesday      789        38.5
+Wednesday    811        31.1
+
+Bypass by month:
+         trips  bypass_pct
+month                     
+2015-03     47        38.3
+2015-04   1266        44.9
+2015-05   2489        39.3
+2015-06   1707        30.2
+
+Bypass by recorded plant x hour band:
+plant_recorded  Bugolobi  Lubigi
+band                            
+<=8h                14.5    53.3
+9-11h               14.0    50.3
+12-14h              19.9    51.4
+15-17h              18.9    50.4
+18h+                20.0   100.0
+
+vehicles: 33 | median trips/vehicle: 153
+vehicles with >=10 trips: 32 | bypass-rate quartiles: [0.1, 0.38, 0.59]
+top 10 vehicles account for 65.6% of bypassed trips
+vehicles that used both plants: 0

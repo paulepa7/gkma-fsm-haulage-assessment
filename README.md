@@ -1,0 +1,288 @@
+# Faecal Sludge Haulage in Greater Kampala (GKMA)
+
+**Re-evaluating 2015 emptying trips on the real road network under current and planned treatment-plant scenarios**
+
+[Key findings](#key-findings) · [Scenarios](#scenarios) · [Results tables](#results) · [Bypass analysis](#bypass) · [How to reproduce](#reproduce) · [Data & citation](#data-citation) · [License](#license)
+
+Open research · Kampala case study · Builds on [Schoebitz et al. (2017)](https://doi.org/10.3390/su9020194)
+
+---
+
+## What this is
+
+In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala. Schoebitz et al. (2017) analysed service coverage and proposed an optimised plant configuration using **straight-line (Euclidean) distances**.
+
+This repository re-runs the same trips on the **actual OpenStreetMap drivable network**. It quantifies:
+
+- How much longer real road distances are than straight-line distances (circuity)
+- How often trucks bypassed a nearer plant (and the extra kilometres that created)
+- Fleet vehicle-kilometres (VKT) and estimated haulage cost under five plant configurations, from the observed 2015 pattern to a 2030 master-plan footprint
+
+**5,509** cleaned trips retained  
+**5 scenarios** (observed → optimal existing plants → 2030 plan)  
+**Up to 41 %** reduction in fleet VKT under the fullest plant set  
+
+The original GPS data are openly available (CC-BY) via the [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) package and the supplementary materials of the 2017 paper.
+
+---
+
+## Key findings
+
+| Metric | A1 (observed) | A2 (optimal existing) | B (Schoebitz vision) | C (2026 footprint) | D (2030 masterplan) |
+|--------|---------------|-----------------------|----------------------|--------------------|---------------------|
+| Mean road distance (km) | 8.21 | 6.90 | 5.26 | 5.74 | **4.83** |
+| Median road distance (km) | 7.05 | 5.90 | 4.42 | 4.82 | **4.39** |
+| Mean drive time (min) | 15.5 | 13.3 | 11.8 | 12.0 | **11.3** |
+| Fleet VKT one-way (km) | 45,233 | 38,042 | 29,007 | 31,643 | **26,617** |
+| VKT change vs A1 | — | −16 % | −36 % | −30 % | **−41 %** |
+| Est. haulage cost (USD) | 72,274 | 60,786 | 46,349 | 50,560 | **42,529** |
+
+- **Circuity is stable** (~1.34–1.37 mean). The road network is consistently ~35 % longer than the straight line.
+- **37.8 % of trips bypassed a nearer plant** in 2015. Almost all of the excess distance came from Lubigi-recorded trips (52 % bypass rate).
+- Adding the two plants proposed by Schoebitz et al. (Nalukolongo + Kinawataka) already cuts fleet VKT by more than a third.
+- The 2030 configuration (seven plants) yields the lowest distances and cost, with most trips staying under 5 km.
+
+> **Benchmark check.** Schoebitz et al. reported a linear mean of 6.4 km (existing) → 5.4 km (projected). This analysis recovers 6.53 km / 5.44 km linear means, confirming the trip set is essentially the same.
+
+---
+
+## Scenarios
+
+| Code | Description | Active plants |
+|------|-------------|---------------|
+| **A1** | Observed 2015 assignments | Lubigi, Bugolobi |
+| **A2** | Same two plants, each trip routed to the nearer one | Lubigi, Bugolobi |
+| **B** | Future vision from Schoebitz et al. (2017) | + Nalukolongo, Kinawataka |
+| **C** | Approximate 2026 operational footprint | Lubigi, Bugolobi, Nalukolongo, Busukuma |
+| **D** | 2030 Greater Kampala master-plan footprint | All seven sites (adds Kajjansi, Mukono-Katikolo) |
+
+Plant coordinates and scenario definitions are hard-coded in `code/gkma_fsm_4scenarios_v3.py` and can be edited there.
+
+---
+
+## Results
+
+### Scenario comparison (full table)
+
+See [`results/tables/scenario_comparison.csv`](results/tables/scenario_comparison.csv) or the human-readable digest below.
+
+<details>
+<summary>Click to expand full summary table</summary>
+
+```
+Scenario                          A1            A2             B             C            D
+N trips                         5509          5509          5509          5509         5509
+Linear mean km                  6.53          5.44          4.13          4.55         3.75
+Linear median km                5.49          4.56          3.33          3.74          3.3
+Road mean km                    8.21           6.9          5.26          5.74         4.83
+Road median km                  7.05           5.9          4.42          4.82         4.39
+Road Q1 km                      4.79          4.35          2.88          3.43         2.87
+Road Q3 km                      9.89          7.96           6.2          6.53         6.07
+Road IQR km                      5.1          3.61          3.33           3.1          3.2
+Mean circuity                   1.36          1.37          1.36          1.34         1.36
+Median circuity                 1.27          1.29          1.28          1.25         1.28
+Mean drive min                 15.47          13.3         11.77         12.01        11.25
+Median drive min               13.33         11.61         10.09         10.39        10.03
+Mean drive min x1.5             23.2         19.94         17.66         18.02        16.88
+Mean drive min x2.0            30.93         26.59         23.54         24.02         22.5
+Fleet VKT one-way km        45232.51      38042.38      29007.11      31642.96     26616.64
+Fleet VKT round-trip km     90465.02      76084.76      58014.23      63285.92     53233.27
+VKT % vs A1                      0.0         -15.9        -35.87        -30.04       -41.16
+VKT % vs A2                     18.9           0.0        -23.75        -16.82       -30.03
+Est. haulage cost UGX    267414613.3  224906540.35  171490053.72  187073194.16  157357556.7
+Est. haulage cost USD       72274.22      60785.55      46348.66      50560.32     42529.07
+```
+
+</details>
+
+### Catchment shares
+
+| Plant              | A1    | A2    | B     | C     | D     |
+|--------------------|-------|-------|-------|-------|-------|
+| Lubigi             | 61.0 %| 35.7 %| 21.8 %| 21.3 %| 21.3 %|
+| Bugolobi           | 39.0 %| 64.3 %| 27.0 %| 46.9 %| 27.0 %|
+| Nalukolongo        | —     | —     | 30.6 %| 30.6 %| 27.9 %|
+| Kinawataka         | —     | —     | 20.6 %| —     | 18.4 %|
+| Busukuma           | —     | —     | —     | 1.2 % | 1.2 % |
+| Kajjansi           | —     | —     | —     | —     | 2.7 % |
+| Mukono-Katikolo    | —     | —     | —     | —     | 1.6 % |
+
+### Distance distributions
+
+| Scenario | p10 (km) | p90 (km) | max (km) | % > 10 km | % < 5 km | circuity p90 | % circuity > 1.5 |
+|----------|----------|----------|----------|-----------|----------|--------------|------------------|
+| A1       | 3.05     | 14.38    | 45.98    | 24.6 %    | 27.2 %   | 1.66         | 18.0 %           |
+| A2       | 2.81     | 10.77    | 45.98    | 12.6 %    | 36.3 %   | 1.72         | 20.3 %           |
+| B        | 1.89     | 8.86     | 41.74    | 7.3 %     | 62.8 %   | 1.74         | 23.0 %           |
+| C        | 2.12     | 9.83     | 36.90    | 9.7 %     | 54.5 %   | 1.74         | 21.1 %           |
+| D        | 1.89     | 8.24     | 36.90    | 4.4 %     | 64.1 %   | 1.74         | 23.0 %           |
+
+---
+
+## Bypass analysis (A1 vs A2)
+
+37.8 % of the 5,509 trips went to the farther of the two existing plants.
+
+| Recorded plant | Trips | Bypassed | Bypass rate | Mean excess km | Total excess km | Mean excess min |
+|----------------|-------|----------|-------------|----------------|-----------------|-----------------|
+| **All**        | 5,509 | 2,080    | **37.8 %**  | 3.46           | 7,190           | 5.8             |
+| Lubigi         | 3,360 | 1,736    | **51.7 %**  | 3.61           | 6,274           | 5.7             |
+| Bugolobi       | 2,149 | 344      | 16.0 %      | 2.66           | 916             | 5.8             |
+
+- Top 10 vehicles account for **65.6 %** of all bypassed trips.
+- Bypass rate is highest on Saturdays (46 %) and lowest mid-week.
+- No vehicle used both plants; fleets appear plant-loyal.
+
+Per-trip savings relative to A1:
+
+| Scenario | % of trips improved | Mean saving (improved trips) | Mean saving (all trips) | Mean minutes saved |
+|----------|---------------------|------------------------------|-------------------------|--------------------|
+| A2       | 37.7 %              | 3.46 km                      | 1.31 km                 | 2.2                |
+| B        | 67.1 %              | 4.39 km                      | 2.95 km                 | 3.7                |
+| C        | 53.0 %              | 4.65 km                      | 2.47 km                 | 3.5                |
+| D        | 67.3 %              | 5.02 km                      | 3.38 km                 | 4.2                |
+
+---
+
+## Figures
+
+Place the maps and charts generated by the script (or your own versions) in `results/figures/`. Suggested set:
+
+**Maps**
+- `catchment_A1.png` … `catchment_D.png` — trip points coloured by assigned plant
+- `road_km_*.png` — continuous road-distance surface
+- `circuity_*.png`
+- `bypass_all.png`, `bypass_recorded_Lubigi.png`, `bypass_recorded_Bugolobi.png`
+- `panel_catchment_all.png` — six-panel overview
+- `routes_A1.png`, `routes_B.png` (+ per-plant route close-ups)
+
+**Charts**
+- `linear_vs_road.png`
+- `distance_boxplot.png`
+- `circuity_hist.png`
+- `catchment_share.png`
+- `vkt_change.png`
+- `drive_minutes.png`
+- `bypass_scatter.png`, `excess_hist.png`, `bypass_rate_by_plant.png`
+
+Once the images are in place they will render automatically in this README (or you can link them from a GitHub Pages site).
+
+---
+
+## How to reproduce
+
+### Requirements
+
+```bash
+pip install osmnx contextily geopandas networkx matplotlib pandas openpyxl pyproj shapely
+```
+
+(Or use the exact environment you ran the original analysis in.)
+
+### Data
+
+The original trip file is the open `trips.xlsx` / `trips.csv` from:
+
+- [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) (recommended)
+- Supplementary material of Schoebitz et al. (2017)
+
+Place it as `trips.xlsx` (or edit the `--data` argument).
+
+### Run
+
+```bash
+python code/gkma_fsm_4scenarios_v3.py \
+  --data trips.xlsx \
+  --outdir results \
+  --graph-cache gkma_drive.graphml \
+  --basemap street
+```
+
+First run downloads and caches the OSM drive network for the GKMA bounding box (several minutes). Subsequent runs load the cache instantly.
+
+Outputs land in:
+
+```
+results/
+  maps/          catchment_*, road_km_*, circuity_*, bypass_*, routes_*
+  charts/        linear_vs_road, distance_boxplot, …
+  bypass/        bypass_scatter, excess_hist, …
+  tables/        scenario_comparison.csv, bypass_summary.csv, trips_*.csv, …
+  geojson/       trips_*.geojson, facilities.geojson, routes_*.geojson
+  scenario_summary.json
+```
+
+### Optional flags
+
+- `--refresh-graph` — force a fresh OSM download
+- `--basemap {street,topo,gray,none}`
+- `--gkma-boundary path/to/official.geojson` — use an official GKMA polygon instead of the OSM district union
+
+---
+
+## Data & citation
+
+### Source data
+
+Schoebitz, L., Bischoff, F., Lohri, C. R., Niwagaba, C. B., Siber, R., & Strande, L. (2017).  
+*GIS analysis and optimisation of faecal sludge logistics at city-wide scale in Kampala, Uganda.*  
+Sustainability, 9(2), 194. https://doi.org/10.3390/su9020194  
+
+Data package (CC-BY):  
+https://github.com/openwashdata/fslogisticskampala  
+
+### This analysis
+
+If you use the code, tables or derived results, please cite both the original paper and this repository:
+
+```
+[Your name / organisation] (2026). Faecal sludge haulage in Greater Kampala:
+re-evaluation of 2015 trips on the OSM road network under five FSTP scenarios.
+https://github.com/[your-username]/gkma-fsm-haulage
+```
+
+(Replace the placeholder once the repo is published.)
+
+### Cost parameters used
+
+| Parameter                    | Value          |
+|-----------------------------|----------------|
+| Round-trip factor           | 2.0            |
+| Fuel consumption            | 28 L / 100 km  |
+| Fuel price                  | 5,200 UGX / L  |
+| Other operating cost        | 1,500 UGX / km |
+| Exchange rate               | 3,700 UGX / USD|
+
+These are illustrative defaults; edit them at the top of the script.
+
+---
+
+## License
+
+- **Code**: MIT (see `LICENSE`)
+- **Derived tables & figures**: CC-BY 4.0 (same spirit as the source data)
+- **Original GPS data**: CC-BY 4.0 (openwashdata / Eawag)
+
+You are free to reuse, adapt and republish with attribution.
+
+---
+
+## Repository layout
+
+```
+gkma-fsm-haulage/
+├── README.md                 ← this file (landing page)
+├── LICENSE
+├── code/
+│   └── gkma_fsm_4scenarios_v3.py
+├── results/
+│   ├── summary_digest.txt
+│   ├── tables/               ← CSVs ready for further analysis
+│   └── figures/              ← drop maps & charts here
+├── data/                     ← optional local copy of trips.xlsx (gitignored if large)
+└── docs/                     ← optional GitHub Pages source
+```
+
+---
+
+*Built with OSMnx + NetworkX on the OpenStreetMap road network. Benchmark against Schoebitz et al. (2017).*
