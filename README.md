@@ -131,7 +131,7 @@ Est. haulage cost USD       72274.22      60785.55      46348.66      50560.32  
 
 - Top 10 vehicles account for **65.6 %** of all bypassed trips.
 - Bypass rate is highest on Saturdays (46 %) and lowest mid-week.
-- No vehicle used both plants; fleets appear plant-loyal.
+- No vehicle used both plants; fleets appear plant-loyal because the trucks were designated to the respective plants.
 
 Per-trip savings relative to A1:
 
