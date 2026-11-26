@@ -7,7 +7,7 @@ title: Faecal Sludge Haulage · Greater Kampala
 
 Re-evaluating the 2015 GPS emptying trips on the real OpenStreetMap road network under five treatment-plant scenarios.
 
-This page mirrors the [repository README](https://github.com/[your-username]/gkma-fsm-haulage). Replace the placeholder username and enable GitHub Pages (Settings → Pages → Source: `/docs`).
+This page mirrors the [repository README](https://github.com/paulepa7/gkma-fsm-haulage). Replace the placeholder username and enable GitHub Pages (Settings → Pages → Source: `/docs`).
 
 ## Quick numbers
 
