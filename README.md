@@ -188,6 +188,7 @@ Road distance and circuity of every trip, on shared colour scales.
 
 <table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/circuity_A1.png"><img src="https://raw.
 
+---
 
 ## How to reproduce
 
