@@ -42,7 +42,7 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 - Adding the two plants proposed by Schoebitz et al. (Nalukolongo + Kinawataka) already cuts fleet VKT by more than a third.
 - The 2030 configuration (seven plants) yields the lowest distances and cost, with most trips staying under 5 km.
 
-> **Benchmark check.** Schoebitz et al. reported a linear mean of 6.4 km (existing) → 5.4 km (projected). This analysis recovers 6.53 km / 5.44 km linear means, confirming the trip set is essentially the same.
+> **Benchmark check.** "A1's linear mean (6.53 km) is close to the 6.4 km in Schoebitz et al. (2017), confirming the trip set is similar.
 
 ---
 
@@ -237,7 +237,7 @@ If you use the code, tables or derived results, please cite both the original pa
 
 ```
 Edwin Paul Kyabaggu (2026). Road-network analysis of faecal sludge haulage in Greater Kampala: comparing observed 2015 trips with alternative treatment plant configurations.
-https://github.com/paulepa7/gkma-fsm-haulage
+https://github.com/paulepa7/gkma-fsm-haulage-assessment
 ```
 
 
