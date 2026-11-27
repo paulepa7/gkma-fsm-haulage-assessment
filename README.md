@@ -146,77 +146,47 @@ Per-trip savings relative to A1:
 
 ## Figures
 
+<sub>Click any image for the full-resolution version.</sub>
+
+### Highlights
+
+<table><tr><td width="100%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/catchment_A1.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/catchment_a1.png" alt="Catchment A1" width="100%"></a><br><sub>Catchment A1</sub></td></tr></table>
+
+<table><tr><td width="100%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/bypass_all.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/bypass_all.png" alt="Blue: went to the nearest plant. Red: bypassed a nearer plant" width="100%"></a><br><sub>Blue: went to the nearest plant. Red: bypassed a nearer plant</sub></td></tr></table>
+
+<table><tr><td width="100%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/linear_vs_road.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/linear_vs_road.png" alt="Mean straight-line vs road distance, with the Schoebitz et al. (2017) benchmark" width="100%"></a><br><sub>Mean straight-line vs road distance, with the Schoebitz et al. (2017) benchmark</sub></td></tr></table>
+
+<table><tr><td width="100%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/vkt_change.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/vkt_change.png" alt="Change in fleet vehicle-km relative to observed 2015 trips (A1)" width="100%"></a><br><sub>Change in fleet vehicle-km relative to observed 2015 trips (A1)</sub></td></tr></table>
+
 ### Catchments by scenario
 
 Each point is one emptying trip, coloured by the plant it is assigned to.
 
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/panel_catchment_all.png"><img src="assets/figures/maps/panel_catchment_all.png" alt="All scenarios side by side." width="100%"></a><br>
-<em>All scenarios side by side. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/catchment_A1.png"><img src="assets/figures/maps/catchment_a1.png" alt="Catchment A1" width="100%"></a><br>
-<em>Catchment A1 (click for full resolution)</em></p>
+<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/panel_catchment_all.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/panel_catchment_all.png" alt="All scenarios side by side" width="100%"></a><br><sub>All scenarios side by side</sub></td><td width="50%"></td></tr></table>
 
 ### Real road routes for sample pickups
 
 Solid lines are shortest paths on the OpenStreetMap drivable network; dotted lines are straight-line distances.
 
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_A1.png"><img src="assets/figures/maps/routes_a1.png" alt="Scenario A1: sample pickups routed to Lubigi and Bugolobi on real roads (solid) vs straight line (dotted)." width="100%"></a><br>
-<em>Scenario A1: sample pickups routed to Lubigi and Bugolobi on real roads (solid) vs straight line (dotted). (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_A1_Lubigi.png"><img src="assets/figures/maps/routes_a1_lubigi.png" alt="Routes A1 Lubigi" width="100%"></a><br>
-<em>Routes A1 Lubigi (click for full resolution)</em></p>
+<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_A1.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_a1.png" alt="Scenario A1: sample pickups on real roads (solid) vs straight line (dotted)" width="100%"></a><br><sub>Scenario A1: sample pickups on real roads (solid) vs straight line (dotted)</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_A1_Lubigi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_a1_lubigi.png" alt="Routes A1 Lubigi" width="100%"></a><br><sub>Routes A1 Lubigi</sub></td></tr></table>
 
 ### Bypassed trips (A1 vs A2)
 
 Trips that went to a farther plant than necessary in the observed 2015 data.
 
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/bypass_all.png"><img src="assets/figures/maps/bypass_all.png" alt="Blue: went to the nearest plant. Red: bypassed a nearer plant." width="100%"></a><br>
-<em>Blue: went to the nearest plant. Red: bypassed a nearer plant. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/bypass_rate_by_plant.png"><img src="assets/figures/charts/bypass_rate_by_plant.png" alt="Share of trips at each recorded plant that bypassed a nearer one." width="100%"></a><br>
-<em>Share of trips at each recorded plant that bypassed a nearer one. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/bypass_recorded_Lubigi.png"><img src="assets/figures/maps/bypass_recorded_lubigi.png" alt="Bypass recorded Lubigi" width="100%"></a><br>
-<em>Bypass recorded Lubigi (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/bypass_scatter.png"><img src="assets/figures/charts/bypass_scatter.png" alt="Observed vs optimal road distance per trip; the diagonal means no excess." width="100%"></a><br>
-<em>Observed vs optimal road distance per trip; the diagonal means no excess. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/excess_hist.png"><img src="assets/figures/charts/excess_hist.png" alt="Extra road kilometres on bypassed trips." width="100%"></a><br>
-<em>Extra road kilometres on bypassed trips. (click for full resolution)</em></p>
+<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/bypass_rate_by_plant.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/bypass_rate_by_plant.png" alt="Share of trips at each recorded plant that bypassed a nearer one" width="100%"></a><br><sub>Share of trips at each recorded plant that bypassed a nearer one</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/bypass_recorded_Lubigi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/bypass_recorded_lubigi.png" alt="Bypass recorded Lubigi" width="100%"></a><br><sub>Bypass recorded Lubigi</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/bypass_scatter.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/bypass_scatter.png" alt="Observed vs optimal road distance per trip" width="100%"></a><br><sub>Observed vs optimal road distance per trip</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/excess_hist.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/excess_hist.png" alt="Extra road kilometres on bypassed trips" width="100%"></a><br><sub>Extra road kilometres on bypassed trips</sub></td></tr></table>
 
 ### Distance, circuity, time and load
 
 Scenario comparisons.
 
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/catchment_share.png"><img src="assets/figures/charts/catchment_share.png" alt="Share of trips handled by each plant, by scenario." width="100%"></a><br>
-<em>Share of trips handled by each plant, by scenario. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/circuity_hist.png"><img src="assets/figures/charts/circuity_hist.png" alt="Circuity (road / straight-line) distributions by scenario." width="100%"></a><br>
-<em>Circuity (road / straight-line) distributions by scenario. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/distance_boxplot.png"><img src="assets/figures/charts/distance_boxplot.png" alt="Distribution of trip road distances by scenario." width="100%"></a><br>
-<em>Distribution of trip road distances by scenario. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/drive_minutes.png"><img src="assets/figures/charts/drive_minutes.png" alt="Drive time at free-flow speeds and with x1.5 / x2 traffic multipliers." width="100%"></a><br>
-<em>Drive time at free-flow speeds and with x1.5 / x2 traffic multipliers. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/linear_vs_road.png"><img src="assets/figures/charts/linear_vs_road.png" alt="Mean straight-line vs road distance, with the Schoebitz et al. (2017) benchmark." width="100%"></a><br>
-<em>Mean straight-line vs road distance, with the Schoebitz et al. (2017) benchmark. (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/vkt_change.png"><img src="assets/figures/charts/vkt_change.png" alt="Change in fleet vehicle-kilometres relative to the observed 2015 trips (A1)." width="100%"></a><br>
-<em>Change in fleet vehicle-kilometres relative to the observed 2015 trips (A1). (click for full resolution)</em></p>
+<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/catchment_share.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/catchment_share.png" alt="Share of trips handled by each plant, by scenario" width="100%"></a><br><sub>Share of trips handled by each plant, by scenario</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/circuity_hist.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/circuity_hist.png" alt="Circuity (road / straight-line) by scenario" width="100%"></a><br><sub>Circuity (road / straight-line) by scenario</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/distance_boxplot.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/distance_boxplot.png" alt="Distribution of trip road distances by scenario" width="100%"></a><br><sub>Distribution of trip road distances by scenario</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/drive_minutes.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/drive_minutes.png" alt="Drive time at free-flow speeds and with x1.5 / x2 traffic" width="100%"></a><br><sub>Drive time at free-flow speeds and with x1.5 / x2 traffic</sub></td></tr></table>
 
 ### Trip-level maps
 
 Road distance and circuity of every trip, on shared colour scales.
 
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/circuity_A1.png"><img src="assets/figures/maps/circuity_a1.png" alt="Circuity A1" width="100%"></a><br>
-<em>Circuity A1 (click for full resolution)</em></p>
-
-<p><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/road_km_A1.png"><img src="assets/figures/maps/road_km_a1.png" alt="Road km A1" width="100%"></a><br>
-<em>Road km A1 (click for full resolution)</em></p>
-
+<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/circuity_A1.png"><img src="https://raw.
 
 ---
 
