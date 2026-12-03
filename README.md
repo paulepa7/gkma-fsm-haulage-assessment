@@ -56,7 +56,8 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 | **C** | Approximate 2026 operational configuration | Lubigi, Bugolobi, Nalukolongo, Busukuma |
 | **D** | 2030 Greater Kampala master-plan configuration | Lubigi, Nalukolongo, Busukuma, Kajjansi, Mukono-Katikolo |
 
-Plant coordinates and scenario definitions are hard-coded in `code/gkma_fsm_4scenarios_v3.py` and can be edited there.
+Plant coordinates and scenario definitions are hard-coded in `code/gkma_fsm_4scenarios_v5.py` and can be edited there.
+**Note:** In the greater Kampala master plan, Bugolobi is anticipate to fully become a wastewater treatment plant with no trucks dumping faecal sludge there. The 2008 Kampala sanitation program had considered Kinawataka as a suitable location for a FSTP to serve the eastern side of Kampala. However, a wastewater sreening and grit removal facility was constructed there thereby requiring selection of another are to serve the east side hence adoption of the FSTP in Mukono-Katikolo.
 
 ---
 
@@ -70,27 +71,27 @@ See [`results/tables/scenario_comparison.csv`](results/tables/scenario_compariso
 <summary>Click to expand full summary table</summary>
 
 ```
-Scenario                          A1            A2             B             C            D
-N trips                         5509          5509          5509          5509         5509
-Linear mean km                  6.53          5.44          4.83          4.55         6.21
-Linear median km                5.49          4.56          3.95          3.74         5.87
-Road mean km                    8.21           6.9          6.00          5.74         7.80
-Road median km                  7.05           5.9          4.97          4.82         7.10
-Road Q1 km                      4.79          4.35          2.88          3.43         2.87
-Road Q3 km                      9.89          7.96           6.2          6.53         6.07
-Road IQR km                      5.1          3.61          3.33           3.1          3.2
-Mean circuity                   1.36          1.37          1.36          1.34         1.36
-Median circuity                 1.27          1.29          1.28          1.25         1.28
-Mean drive min                 15.47          13.3         11.77         12.01        11.25
-Median drive min               13.33         11.61         10.09         10.39        10.03
-Mean drive min x1.5             23.2         19.94         17.66         18.02        16.88
-Mean drive min x2.0            30.93         26.59         23.54         24.02         22.5
-Fleet VKT one-way km        45232.51      38042.38      29007.11      31642.96     26616.64
-Fleet VKT round-trip km     90465.02      76084.76      58014.23      63285.92     53233.27
-VKT % vs A1                      0.0         -15.9        -35.87        -30.04       -41.16
-VKT % vs A2                     18.9           0.0        -23.75        -16.82       -30.03
-Est. haulage cost UGX    267414613.3  224906540.35  171490053.72  187073194.16  157357556.7
-Est. haulage cost USD       72274.22      60785.55      46348.66      50560.32     42529.07
+Scenario                          A1            A2             B             C             D
+N trips                         5509          5509          5509          5509          5509
+Linear mean km                  6.53          5.44          4.83          4.55          6.22
+Linear median km                5.49          4.56          3.95          3.74          5.87
+Road mean km                    8.21           6.9          6.01          5.74          7.81
+Road median km                  7.05           5.9          4.97          4.82           7.1
+Road Q1 km                      4.79          4.35          3.34          3.43          4.11
+Road Q3 km                      9.89          7.96          7.31          6.53         10.99
+Road IQR km                      5.1          3.61          3.97           3.1          6.88
+Mean circuity                   1.36          1.37          1.31          1.34           1.3
+Median circuity                 1.27          1.29          1.24          1.25          1.26
+Mean drive min                 15.47          13.3         13.38         12.01         15.62
+Median drive min               13.33         11.61         11.64         10.39         13.41
+Mean drive min x1.5             23.2         19.94         20.08         18.02         23.43
+Mean drive min x2.0            30.93         26.59         26.77         24.02         31.24
+Fleet VKT one-way km        45232.51      38042.38      33090.43      31642.96      43014.75
+Fleet VKT round-trip km     90465.02      76084.76      66180.86      63285.92      86029.49
+VKT % vs A1                      0.0         -15.9        -26.84        -30.04          -4.9
+VKT % vs A2                     18.9           0.0        -13.02        -16.82         13.07
+Est. haulage cost UGX    267414613.3  224906540.35  195630624.83  187073194.16  254303185.14
+Est. haulage cost USD       72274.22      60785.55      52873.14      50560.32      68730.59
 ```
 
 </details>
@@ -99,13 +100,13 @@ Est. haulage cost USD       72274.22      60785.55      46348.66      50560.32  
 
 | Plant              | A1    | A2    | B     | C     | D     |
 |--------------------|-------|-------|-------|-------|-------|
-| Lubigi             | 61.0 %| 35.7 %| 21.8 %| 21.3 %| 21.3 %|
-| Bugolobi           | 39.0 %| 64.3 %| 27.0 %| 46.9 %| 27.0 %|
-| Nalukolongo        | —     | —     | 30.6 %| 30.6 %| 27.9 %|
-| Kinawataka         | —     | —     | 20.6 %| —     | 18.4 %|
-| Busukuma           | —     | —     | —     | 1.2 % | 1.2 % |
+| Lubigi             | 61.0 %| 35.7 %| 27.0 %| 21.3 %| 49.1 %|
+| Bugolobi           | 39.0 %| 64.3 %| 0.00 %| 46.9 %| 0.00 %|
+| Nalukolongo        | —     | —     | 40.2 %| 30.6 %| 40.7 %|
+| Kinawataka         | —     | —     | 32.8 %| —     | 0.00 %|
+| Busukuma           | —     | —     | —     | 1.2 % | 1.6 % |
 | Kajjansi           | —     | —     | —     | —     | 2.7 % |
-| Mukono-Katikolo    | —     | —     | —     | —     | 1.6 % |
+| Mukono-Katikolo    | —     | —     | —     | —     | 5.9 % |
 
 ### Distance distributions
 
@@ -129,9 +130,7 @@ Est. haulage cost USD       72274.22      60785.55      46348.66      50560.32  
 | Lubigi         | 3,360 | 1,736    | **51.7 %**  | 3.61           | 6,274           | 5.7             |
 | Bugolobi       | 2,149 | 344      | 16.0 %      | 2.66           | 916             | 5.8             |
 
-- Top 10 vehicles account for **65.6 %** of all bypassed trips.
-- Bypass rate is highest on Saturdays (46 %) and lowest mid-week.
-- No vehicle used both plants; fleets appear plant-loyal because the trucks were designated to the respective plants.
+- No vehicle used both plants which makes the fleets appear plant-loyal. However, this is because the trucks were designated to the respective plants.
 
 Per-trip savings relative to A1:
 
