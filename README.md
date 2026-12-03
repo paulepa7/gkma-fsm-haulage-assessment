@@ -20,7 +20,7 @@ This repository re-runs the same trips on the **actual OpenStreetMap drivable ne
 
 **5,509** cleaned trips retained  
 **5 scenarios** (observed → optimal existing plants → 2030 masterplan)  
-**Up to 41 %** reduction in fleet VKT under the fullest plant set  
+**Up to 30 %** reduction in fleet VKT under the 2026 approximate operating configuration  
 
 The original GPS data are openly available (CC-BY) via the [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) package and the supplementary materials of the 2017 paper.
 
