@@ -57,7 +57,8 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 | **D** | 2030 Greater Kampala master-plan configuration | Lubigi, Nalukolongo, Busukuma, Kajjansi, Mukono-Katikolo |
 
 Plant coordinates and scenario definitions are hard-coded in `code/gkma_fsm_4scenarios_v5.py` and can be edited there.
-**Note:** In the greater Kampala master plan, Bugolobi is anticipate to fully become a wastewater treatment plant with no trucks dumping faecal sludge there. The 2008 Kampala sanitation program had considered Kinawataka as a suitable location for a FSTP to serve the eastern side of Kampala. However, a wastewater sreening and grit removal facility was constructed there thereby requiring selection of another are to serve the east side hence adoption of the FSTP in Mukono-Katikolo.
+
+**Note:** In the greater Kampala master plan, Bugolobi is anticipated to fully become a wastewater treatment plant with no trucks dumping faecal sludge there. The 2008 Kampala sanitation program had considered Kinawataka as a suitable location for a FSTP to serve the eastern side of Kampala. However, a wastewater sreening and grit removal facility was constructed there thereby requiring selection of another area to serve the east side hence adoption of the idea to construct a FSTP in Mukono-Katikolo.
 
 ---
 
