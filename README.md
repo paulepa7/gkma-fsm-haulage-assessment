@@ -1,6 +1,6 @@
 # Faecal Sludge Haulage in Greater Kampala Metropolitan Area (GKMA)
 
-**Re-evaluating 2015 emptying trips using real road network under current and planned treatment-plant scenarios**
+**Re-evaluating 2015 emptying trips using real drivable road network under current and planned treatment-plant scenarios**
 
 [Key findings](#key-findings) · [Scenarios](#scenarios) · [Results tables](#results) · [Bypass analysis](#bypass) · [How to reproduce](#reproduce) · [Data & citation](#data-citation) · [License](#license)
 
@@ -10,7 +10,7 @@ Open research · Kampala case study · Builds on [Schoebitz et al. (2017)](https
 
 ## What this is
 
-In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala. Schoebitz et al. (2017) analysed service coverage and proposed an optimised plant configuration using **straight-line (Euclidean) distances**.
+In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala. Schoebitz et al. (2017) analysed service coverage and assesed the reduction in faecal sludge haulage distance using **straight-line (Euclidean) distances** based on a three plant configurationan adopted from the Kampala sanitation program report developed by Fichtner Water & Transportation in association with M&E Associates in 2008.
 
 This repository re-runs the same trips on the **actual OpenStreetMap drivable network**. It quantifies:
 
@@ -30,12 +30,12 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 
 | Metric | A1 (observed) | A2 (Routed to nearest plant) | B (Schoebitz et al. (2017) future vision) | C (2026 footprint) | D (2030 masterplan) |
 |--------|---------------|-----------------------|----------------------|--------------------|---------------------|
-| Mean road distance (km) | 8.21 | 6.90 | 5.26 | 5.74 | **4.83** |
-| Median road distance (km) | 7.05 | 5.90 | 4.42 | 4.82 | **4.39** |
-| Mean drive time (min) | 15.5 | 13.3 | 11.8 | 12.0 | **11.3** |
-| Fleet VKT one-way (km) | 45,233 | 38,042 | 29,007 | 31,643 | **26,617** |
-| VKT change vs A1 | — | −16 % | −36 % | −30 % | **−41 %** |
-| Est. haulage cost (USD) | 72,274 | 60,786 | 46,349 | 50,560 | **42,529** |
+| Mean road distance (km) | 8.21 | 6.90 | 6.00 | **5.74** | 7.80 |
+| Median road distance (km) | 7.05 | 5.90 | 4.97 | **4.82** | 7.1 |
+| Mean drive time (min) | 15.5 | 13.3 | 13.4 | **12.0** | 15.6 |
+| Fleet VKT one-way (km) | 45,233 | 38,042 | 33,090 | **31,643** | 43,014 |
+| VKT change vs A1 | — | −16 % | −27 % | **−30 %** | −4.9 % |
+| Est. haulage cost (USD) | 72,274 | 60,786 | 52,873 | **50,560** | 68,730 |
 
 - **Circuity is stable** (~1.34–1.37 mean). The road network is consistently ~35 % longer than the straight line.
 - **37.8 % of trips bypassed a nearer plant** in 2015. Almost all of the excess distance came from Lubigi-recorded trips (52 % bypass rate).
@@ -52,9 +52,9 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 |------|-------------|---------------|
 | **A1** | Observed 2015 assignments | Lubigi, Bugolobi |
 | **A2** | Same two plants, each trip routed to the nearer one | Lubigi, Bugolobi |
-| **B** | Future vision from Schoebitz et al. (2017) | + Nalukolongo, Kinawataka |
-| **C** | Approximate 2026 operational footprint | Lubigi, Bugolobi, Nalukolongo, Busukuma |
-| **D** | 2030 Greater Kampala master-plan footprint | All seven sites (adds Kajjansi, Mukono-Katikolo) |
+| **B** | Future vision from Schoebitz et al. (2017) | Lubigi, Kinawataka, Nalukolongo |
+| **C** | Approximate 2026 operational configuration | Lubigi, Bugolobi, Nalukolongo, Busukuma |
+| **D** | 2030 Greater Kampala master-plan configuration | Lubigi, Nalukolongo, Busukuma, Kajjansi, Mukono-Katikolo |
 
 Plant coordinates and scenario definitions are hard-coded in `code/gkma_fsm_4scenarios_v3.py` and can be edited there.
 
@@ -72,10 +72,10 @@ See [`results/tables/scenario_comparison.csv`](results/tables/scenario_compariso
 ```
 Scenario                          A1            A2             B             C            D
 N trips                         5509          5509          5509          5509         5509
-Linear mean km                  6.53          5.44          4.13          4.55         3.75
-Linear median km                5.49          4.56          3.33          3.74          3.3
-Road mean km                    8.21           6.9          5.26          5.74         4.83
-Road median km                  7.05           5.9          4.42          4.82         4.39
+Linear mean km                  6.53          5.44          4.83          4.55         6.21
+Linear median km                5.49          4.56          3.95          3.74         5.87
+Road mean km                    8.21           6.9          6.00          5.74         7.80
+Road median km                  7.05           5.9          4.97          4.82         7.10
 Road Q1 km                      4.79          4.35          2.88          3.43         2.87
 Road Q3 km                      9.89          7.96           6.2          6.53         6.07
 Road IQR km                      5.1          3.61          3.33           3.1          3.2
