@@ -4,7 +4,7 @@
 
 [Key findings](#key-findings) · [Scenarios](#scenarios) · [Results tables](#results) · [Bypass analysis](#bypass) · [How to reproduce](#reproduce) · [Data & citation](#data-citation) · [License](#license)
 
-Open research · Kampala case study · Builds on [Schoebitz et al. (2017)](https://doi.org/10.3390/su9020194)
+This work builds on a study by [Schoebitz et al. (2017)](https://doi.org/10.3390/su9020194)
 
 ---
 
@@ -18,15 +18,22 @@ This repository re-runs the same trips on the **actual OpenStreetMap drivable ne
 - How often trucks bypassed a nearer plant (and the extra kilometres that created)
 - Fleet vehicle-kilometres (VKT) and estimated haulage cost under five plant configurations, from the observed 2015 pattern to a 2030 master-plan footprint target
 
-**5,509** cleaned trips retained  
-**5 scenarios** (observed → optimal existing plants → 2030 masterplan)  
-**Up to 30 %** reduction in fleet VKT under the 2026 approximate operating configuration  
-
 The original GPS data are openly available (CC-BY) via the [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) package and the supplementary materials of the 2017 paper.
+The drivable road network was downloaded from OpenStreetMap using the OSMnx Python library on 23rd November, 2026 for the GKMA bounding box, run in Google Colab, and saved as gkma_drive.graphml for reuse across scenarios.
 
 ---
 
 ## Key findings
+
+- **5,509** cleaned trips analysed across **5 scenarios**.
+- **Circuity is stable.** Mean road/straight-line ratio is 1.30 to 1.37 across scenarios, so roads are roughly 30 to 37 % longer than the straight line.
+- **37.8 % of trips bypassed a nearer plant** in 2015. Lubigi-recorded trips had a 51.7 % bypass rate and account for about 87 % of the excess kilometres.
+- **Routing every trip to the nearest of the two existing plants (A2)** cuts fleet VKT by 16 %, with no new infrastructure.
+- **The vision of Schoebitz et al. (Scenario B)** cuts fleet VKT by about 27 %.
+- **The approximate 2026 operating configuration (Scenario C)** gives the lowest distance and cost: −30 % VKT, and 54.5 % of trips under 5 km.
+- **The 2030 master plan (D)** gives only −4.9 % against observed, and is 13 % worse than simply routing to the nearest existing plant (A2). his raises the need to consider complementary decentralised collection arrangements, including faecal sludge transfer stations, alongside opportunities for expanding sewerage connections in suitable urban areas.
+
+![Change in fleet vehicle-km relative to observed 2015 trips](docs/assets/figures/charts/vkt_change.png)
 
 | Metric | A1 (observed) | A2 (Routed to nearest plant) | B (Schoebitz et al. (2017) future vision) | C (2026 footprint) | D (2030 masterplan) |
 |--------|---------------|-----------------------|----------------------|--------------------|---------------------|
@@ -259,7 +266,7 @@ https://github.com/paulepa7/gkma-fsm-haulage-assessment
 ## License
 
 - **Code**: MIT (see `LICENSE`)
-- **Derived tables & figures**: CC-BY 4.0 (same spirit as the source data)
+- **Derived tables & figures**: CC-BY 4.0 
 - **Original GPS data**: CC-BY 4.0 (openwashdata / Eawag)
 
 You are free to reuse, adapt and republish with attribution.
