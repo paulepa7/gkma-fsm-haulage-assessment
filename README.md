@@ -2,7 +2,7 @@
 
 **Re-evaluating 2015 emptying trips using real drivable road network under current and planned treatment-plant scenarios**
 
-[Key findings](#key-findings) · [Scenarios](#scenarios) · [Results tables](#results) · [License](#license)
+[Key findings](#key-findings) · [Scenarios](#scenarios) · [Results](#results) · [License](#license)
 
 This work builds on a study by [Schoebitz et al. (2017)](https://doi.org/10.3390/su9020194)
 
