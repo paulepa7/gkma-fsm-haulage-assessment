@@ -224,14 +224,6 @@ results/
   scenario_summary.json
 ```
 
-### Optional flags
-
-- `--refresh-graph` — force a fresh OSM download
-- `--basemap {street,topo,gray,none}`
-- `--gkma-boundary path/to/official.geojson` — use an official GKMA polygon instead of the OSM district union
-
----
-
 ## Data & citation
 
 ### Source data
