@@ -26,7 +26,7 @@ The drivable road network was downloaded from OpenStreetMap with OSMnx (23rd Nov
 
 ## Key findings
 
-- **5,509** cleaned trips analysed across **5 scenarios**.
+- **5,509** emptying trips happened within the Greater Kampala Metropolitan Area and were analysed across **5 scenarios**.
 - **Circuity is stable.** Mean road / straight-line ratio is 1.30–1.37 across scenarios (roads are roughly 30–37 % longer than the straight line).
 - **37.8 % of trips bypassed a nearer plant** in 2015. Lubigi-recorded trips had a 51.7 % bypass rate and account for ~87 % of the excess kilometres.
 - **Routing every trip to the nearest of the two existing plants (A2)** cuts fleet VKT by 15.9 % with no new infrastructure.
@@ -225,7 +225,7 @@ Original trip file (`trips.xlsx` / `trips.csv`) from:
 - [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) (recommended)
 - Supplementary material of Schoebitz et al. (2017)
 
-Place it as `trips.xlsx` (or edit the `--data` argument).
+Place it as `trips.xlsx` .
 
 ### Run
 
@@ -237,7 +237,7 @@ python code/gkma_fsm_4scenarios_v3.py \
   --basemap street
 ```
 
-First run downloads and caches the OSM drive network for the GKMA bounding box (several minutes). Subsequent runs load the cache instantly.
+First run downloads and caches the OSM drive network for the GKMA bounding box ( this takes several minutes). Subsequent runs load the cache instantly.
 
 Outputs land in:
 
