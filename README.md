@@ -186,7 +186,29 @@ Per-trip savings relative to A1:
 
 Solid lines are shortest paths on the OpenStreetMap drivable network; dotted lines are straight-line distances.
 
-<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_A1.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_a1.png" alt="Scenario A1: All sample pickups on real roads (solid) vs straight line (dotted)" width="100%"></a><br><sub>Scenario A1: All sample pickups on real roads (solid) vs straight line (dotted)</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_A1_Bugolobi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_a1_bugolobi.png" alt="Scenario A1: Sample pickups routed to Bugolobi" width="100%"></a><br><sub>Scenario A1: Sample pickups routed to Bugolobi</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_A1_Lubigi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_a1_lubigi.png" alt="Scenario A1: Sample pickups routed to Lubigi" width="100%"></a><br><sub>Scenario A1: Sample pickups routed to Lubigi</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_B.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_b.png" alt="Scenario B: All sample pickups routed on real roads" width="100%"></a><br><sub>Scenario B: All sample pickups routed on real roads</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_B_Bugolobi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_b_bugolobi.png" alt="Scenario B: Sample pickups routed to Bugolobi" width="100%"></a><br><sub>Scenario B: Sample pickups routed to Bugolobi</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_B_Kinawataka.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_b_kinawataka.png" alt="Scenario B: Sample pickups routed to Kinawataka" width="100%"></a><br><sub>Scenario B: Sample pickups routed to Kinawataka</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_B_Lubigi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_b_lubigi.png" alt="Scenario B: Sample pickups routed to Lubigi" width="100%"></a><br><sub>Scenario B: Sample pickups routed to Lubigi</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/routes_B_Nalukolongo.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/routes_b_nalukolongo.png" alt="Scenario B: Sample pickups routed to Nalukolongo" width="100%"></a><br><sub>Scenario B: Sample pickups routed to Nalukolongo</sub></td></tr></table>
+![Scenario A1: all sample pickups on real roads (solid) vs straight line (dotted)](docs/assets/figures/maps/routes_a1.png)
+
+*Scenario A1: all sample pickups on real roads (solid) vs straight line (dotted).*
+
+![Scenario A1: sample pickups routed to Bugolobi](docs/assets/figures/maps/routes_a1_bugolobi.png)
+
+*Scenario A1: sample pickups routed to Bugolobi.*
+
+![Scenario A1: sample pickups routed to Lubigi](docs/assets/figures/maps/routes_a1_lubigi.png)
+
+*Scenario A1: sample pickups routed to Lubigi.*
+
+![Scenario B: all sample pickups routed on real roads](docs/assets/figures/maps/routes_b.png?v=2)
+
+*Scenario B: all sample pickups routed on real roads.*
+
+![Scenario B: sample pickups routed to Kinawataka](docs/assets/figures/maps/routes_b_kinawataka.png)
+
+*Scenario B: sample pickups routed to Kinawataka.*
+
+![Scenario B: sample pickups routed to Nalukolongo](docs/assets/figures/maps/routes_b_nalukolongo.png)
+
+*Scenario B: sample pickups routed to Nalukolongo.*
 
 ### Bypassed trips (A1 vs A2)
 
@@ -194,11 +216,9 @@ Trips that went to a farther plant than necessary in the observed 2015 data.
 
 ![Bypassed trips recorded at Bugolobi](docs/assets/figures/maps/bypass_recorded_bugolobi.png)
 
-*Bypassed trips recorded at Bugolobi.*
 
 ![Bypassed trips recorded at Lubigi](docs/assets/figures/maps/bypass_recorded_lubigi.png)
 
-*Bypassed trips recorded at Lubigi.*
 
 ### Distance, circuity, time and load
 
