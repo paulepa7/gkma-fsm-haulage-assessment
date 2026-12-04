@@ -42,8 +42,6 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 - Adding the two plants proposed by Schoebitz et al. (Nalukolongo + Kinawataka) already cuts fleet VKT by more than a third.
 - The 2030 configuration (seven plants) yields the lowest distances and cost, with most trips staying under 5 km.
 
-> **Benchmark check.** "A1's linear mean (6.53 km) is close to the 6.4 km in Schoebitz et al. (2017), confirming the trip set is similar.
-
 ---
 
 ## Scenarios
