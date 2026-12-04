@@ -228,6 +228,17 @@ Scenario comparisons.
 
 ---
 
+## Limitations
+
+- 2015 emptying trips data is reused for 2026 and 2030. Trip locations are the 2015 emptying events. Population growth and changes in service coverage are not modelled.
+- Plant capacity is not modelled: Each trip goes to the nearest active plant regardless of throughput limits or queuing.
+- Free-flow speeds: Drive times use free-flow road speeds. x1.5 and x2.0 traffic multipliers are reported as sensitivities, not measurements.
+- Present-day road network: The current OpenStreetMap network is applied to 2015 trips, so roads built after 2015 are available to all scenarios.
+- A Simple cost model has been adopted: Cost includes fuel and a per-km operating cost only obtained from existing literature abour faecal sludge haulage business models. Labour, tipping fees, and capital costs of new plants are excluded.
+- Scenarios C and D are approximate and the plant sets adopted therein are best estimates of the 2026 operating and 2030 master-plan configurations. The location coordinates are editable in the script incase more accurate data is obtained.
+
+---
+
 ## How to reproduce
 
 ### Requirements
