@@ -31,8 +31,12 @@ The drivable road network was downloaded from OpenStreetMap using the OSMnx Pyth
 - **37.8 % of trips bypassed a nearer plant** in 2015. Lubigi-recorded trips had a 51.7 % bypass rate and account for about 87 % of the excess kilometres.
 - **Routing every trip to the nearest of the two existing plants (A2)** cuts fleet VKT by 15.9 %, with no new infrastructure.
 - **The vision of Schoebitz et al. (Scenario B)** cuts fleet VKT by about 26.8 %.
-- **The approximate 2026 operating configuration (Scenario C)** gives the lowest distance and cost: −30 % VKT, and 54.5 % of trips in this scenario were under 5 km.
+- **The approximate 2026 operating configuration (Scenario C)** gives the lowest travel distance and cost: −30 % VKT, and 54.5 % of trips in this scenario were under 5 km.
 - **The 2030 master plan (D)** gives only −4.9 % VKT against scenario A1 , and is 11 % worse than simply routing to the nearest existing plant (A2). This raises the need to consider complementary decentralised collection arrangements, including faecal sludge transfer stations, alongside opportunities for expanding sewerage connections in suitable urban areas.
+
+![Linear Distance vs Road Distance](docs/assets/figures/charts/linear_vs_road.png)
+
+*As expected, real road distances are longer than linear / Euclidean) distances.*
 
 ![Change in fleet vehicle-km relative to observed 2015 trips](docs/assets/figures/charts/vkt_change.png)
 
@@ -41,6 +45,8 @@ The drivable road network was downloaded from OpenStreetMap using the OSMnx Pyth
 ![Blue: went to the nearest plant. Red: bypassed a nearer plant](docs/assets/figures/maps/bypass_all.png)
 
 *Blue trips went to the nearest plant. Red trips bypassed a nearer one.*
+
+## Overview of modeled results
 
 | Metric | A1 (observed) | A2 (Routed to nearest plant) | B (Schoebitz et al. (2017) future vision) | C (2026 footprint) | D (2030 masterplan) |
 |--------|---------------|-----------------------|----------------------|--------------------|---------------------|
@@ -176,20 +182,6 @@ Per-trip savings relative to A1:
 
 <sub>Click any image for the full-resolution version.</sub>
 
-### Highlights
-
-<table><tr><td width="100%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/bypass_all.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/bypass_all.png" alt="Blue: went to the nearest plant. Red: bypassed a nearer plant" width="100%"></a><br><sub>Blue: went to the nearest plant. Red: bypassed a nearer plant</sub></td></tr></table>
-
-<table><tr><td width="100%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/linear_vs_road.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/linear_vs_road.png" alt="Mean straight-line vs road distance, with the Schoebitz et al. (2017) benchmark" width="100%"></a><br><sub>Mean straight-line vs road distance, with the Schoebitz et al. (2017) benchmark</sub></td></tr></table>
-
-<table><tr><td width="100%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/vkt_change.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/vkt_change.png" alt="Change in fleet vehicle-km relative to observed 2015 trips (A1)" width="100%"></a><br><sub>Change in fleet vehicle-km relative to observed 2015 trips (A1)</sub></td></tr></table>
-
-### Catchments by scenario
-
-Each point is one emptying trip, coloured by the plant it is assigned to.
-
-<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/catchment_A1.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/catchment_a1.png" alt="Scenario A1: Observed 2015 assignments (Lubigi & Bugolobi)" width="100%"></a><br><sub>Scenario A1: Observed 2015 assignments (Lubigi & Bugolobi)</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/catchment_A2.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/catchment_a2.png" alt="Scenario A2: Optimal routing to existing plants" width="100%"></a><br><sub>Scenario A2: Optimal routing to existing plants</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/catchment_b.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/catchment_b.png" alt="Scenario B: Schoebitz et al. (2017) future vision (3 plants)" width="100%"></a><br><sub>Scenario B: Schoebitz et al. (2017) future vision (3 plants)</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/catchment_C.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/catchment_c.png" alt="Scenario C: Approximate 2026 operational footprint (4 plants)" width="100%"></a><br><sub>Scenario C: Approximate 2026 operational footprint (4 plants)</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/catchment_d.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/catchment_d.png" alt="Scenario D: 2030 Greater Kampala master-plan footprint (5 plants)" width="100%"></a><br><sub>Scenario D: 2030 Greater Kampala master-plan footprint (5 plants)</sub></td><td width="50%"></td></tr></table>
-
 ### Real road routes for sample pickups
 
 Solid lines are shortest paths on the OpenStreetMap drivable network; dotted lines are straight-line distances.
@@ -200,7 +192,13 @@ Solid lines are shortest paths on the OpenStreetMap drivable network; dotted lin
 
 Trips that went to a farther plant than necessary in the observed 2015 data.
 
-<table><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/bypass_rate_by_plant.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/bypass_rate_by_plant.png" alt="Share of trips at each recorded plant that bypassed a nearer one" width="100%"></a><br><sub>Share of trips at each recorded plant that bypassed a nearer one</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/bypass_recorded_Bugolobi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/bypass_recorded_bugolobi.png" alt="Bypassed trips recorded at Bugolobi" width="100%"></a><br><sub>Bypassed trips recorded at Bugolobi</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Maps/bypass_recorded_Lubigi.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/maps/bypass_recorded_lubigi.png" alt="Bypassed trips recorded at Lubigi" width="100%"></a><br><sub>Bypassed trips recorded at Lubigi</sub></td><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/bypass_scatter.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/bypass_scatter.png" alt="Observed vs optimal road distance per trip" width="100%"></a><br><sub>Observed vs optimal road distance per trip</sub></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/paulepa7/gkma-fsm-haulage-assessment/blob/main/results/figures/Charts/excess_hist.png"><img src="https://raw.githubusercontent.com/paulepa7/gkma-fsm-haulage-assessment/main/docs/assets/figures/charts/excess_hist.png" alt="Extra road kilometres on bypassed trips" width="100%"></a><br><sub>Extra road kilometres on bypassed trips</sub></td><td width="50%"></td></tr></table>
+![Bypassed trips recorded at Bugolobi](docs/assets/figures/maps/bypass_recorded_bugolobi.png)
+
+*Bypassed trips recorded at Bugolobi.*
+
+![Bypassed trips recorded at Lubigi](docs/assets/figures/maps/bypass_recorded_lubigi.png)
+
+*Bypassed trips recorded at Lubigi.*
 
 ### Distance, circuity, time and load
 
