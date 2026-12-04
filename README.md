@@ -1,4 +1,4 @@
-# Road-network analysis of faecal sludge haulage in Greater Kampala Metropolitan Area (GKMA)
+# Road-network analysis of faecal sludge haulage in Greater Kampala Metropolitan Area
 
 **Re-evaluating 2015 emptying trips using real drivable road network under current and planned treatment-plant scenarios**
 
@@ -10,7 +10,7 @@ This work builds on a study by [Schoebitz et al. (2017)](https://doi.org/10.3390
 
 ## What this is
 
-In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala. Schoebitz et al. (2017) analysed service coverage and assesed the reduction in faecal sludge haulage distance using **straight-line (Euclidean) distances** based on a three plant configurationan adopted from the Kampala sanitation program report developed by Fichtner Water & Transportation in association with M&E Associates in 2008.
+In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala delivering feacal sludge to Lubigi and Bugolobi faecal sludge treatment plants (FSTPs). Schoebitz et al. (2017) analysed service coverage and assesed the reduction in faecal sludge haulage distance using **straight-line (Euclidean) distances** based on a three plant configurationan adopted from the Kampala sanitation program report developed by Fichtner Water & Transportation in association with M&E Associates in 2008.
 
 This repository re-runs the same trips on the **actual OpenStreetMap drivable network**. It quantifies:
 
@@ -287,7 +287,7 @@ https://github.com/openwashdata/fslogisticskampala
 If you use the code, tables or derived results, please cite both the original paper and this repository:
 
 ```
-Edwin Paul Kyabaggu (2026). Road-network analysis of faecal sludge haulage in Greater Kampala Metropolitan Area: comparing observed 2015 trips with alternative treatment plant configurations.
+Edwin Paul Kyabaggu (2026). Road-network analysis of faecal sludge haulage in Greater Kampala Metropolitan Area: comparing observed 2015 trips with alternative treatment plant scenarios.
 https://github.com/paulepa7/gkma-fsm-haulage-assessment
 ```
 
