@@ -19,6 +19,7 @@ This repository re-runs the same trips on the **actual OpenStreetMap drivable ne
 - Fleet vehicle-kilometres (VKT) and estimated haulage cost under five plant configurations, from the observed 2015 pattern to a 2030 master-plan footprint target
 
 The original GPS data are openly available (CC-BY) via the [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) package and the supplementary materials of the 2017 paper.
+
 The drivable road network was downloaded from OpenStreetMap using the OSMnx Python library on 23rd November, 2026 for the GKMA bounding box, run in Google Colab, and saved as gkma_drive.graphml for reuse across scenarios.
 
 ---
@@ -28,12 +29,18 @@ The drivable road network was downloaded from OpenStreetMap using the OSMnx Pyth
 - **5,509** cleaned trips analysed across **5 scenarios**.
 - **Circuity is stable.** Mean road/straight-line ratio is 1.30 to 1.37 across scenarios, so roads are roughly 30 to 37 % longer than the straight line.
 - **37.8 % of trips bypassed a nearer plant** in 2015. Lubigi-recorded trips had a 51.7 % bypass rate and account for about 87 % of the excess kilometres.
-- **Routing every trip to the nearest of the two existing plants (A2)** cuts fleet VKT by 16 %, with no new infrastructure.
-- **The vision of Schoebitz et al. (Scenario B)** cuts fleet VKT by about 27 %.
-- **The approximate 2026 operating configuration (Scenario C)** gives the lowest distance and cost: −30 % VKT, and 54.5 % of trips under 5 km.
-- **The 2030 master plan (D)** gives only −4.9 % against observed, and is 13 % worse than simply routing to the nearest existing plant (A2). his raises the need to consider complementary decentralised collection arrangements, including faecal sludge transfer stations, alongside opportunities for expanding sewerage connections in suitable urban areas.
+- **Routing every trip to the nearest of the two existing plants (A2)** cuts fleet VKT by 15.9 %, with no new infrastructure.
+- **The vision of Schoebitz et al. (Scenario B)** cuts fleet VKT by about 26.8 %.
+- **The approximate 2026 operating configuration (Scenario C)** gives the lowest distance and cost: −30 % VKT, and 54.5 % of trips in this scenario were under 5 km.
+- **The 2030 master plan (D)** gives only −4.9 % VKT against scenario A1 , and is 11 % worse than simply routing to the nearest existing plant (A2). This raises the need to consider complementary decentralised collection arrangements, including faecal sludge transfer stations, alongside opportunities for expanding sewerage connections in suitable urban areas.
 
 ![Change in fleet vehicle-km relative to observed 2015 trips](docs/assets/figures/charts/vkt_change.png)
+
+*Change in fleet vehicle-km against the observed 2015 trips (A1). Scenario C is lowest; D recovers most of the distance.*
+
+![Blue: went to the nearest plant. Red: bypassed a nearer plant](docs/assets/figures/maps/bypass_all.png)
+
+*Blue trips went to the nearest plant. Red trips bypassed a nearer one.*
 
 | Metric | A1 (observed) | A2 (Routed to nearest plant) | B (Schoebitz et al. (2017) future vision) | C (2026 footprint) | D (2030 masterplan) |
 |--------|---------------|-----------------------|----------------------|--------------------|---------------------|
@@ -43,11 +50,6 @@ The drivable road network was downloaded from OpenStreetMap using the OSMnx Pyth
 | Fleet VKT one-way (km) | 45,233 | 38,042 | 33,090 | **31,643** | 43,014 |
 | VKT change vs A1 | — | −16 % | −27 % | **−30 %** | −4.9 % |
 | Est. haulage cost (USD) | 72,274 | 60,786 | 52,873 | **50,560** | 68,730 |
-
-- **Circuity is stable** (~1.34–1.37 mean). The road network is consistently ~35 % longer than the straight line.
-- **37.8 % of trips bypassed a nearer plant** in 2015. Almost all of the excess distance came from Lubigi-recorded trips (52 % bypass rate).
-- Adding the two plants proposed by Schoebitz et al. (Nalukolongo + Kinawataka) already cuts fleet VKT by more than a third.
-- The modelled configuration of the 2026 existing functional FSTPs of Lubigi, Bugolobi, Nalukolongo and Busukuma yields the lowest travel distances and cost, with most trips staying under 5 km.
 
 ---
 
@@ -63,9 +65,43 @@ The drivable road network was downloaded from OpenStreetMap using the OSMnx Pyth
 
 Plant coordinates and scenario definitions are hard-coded in `code/gkma_fsm_4scenarios_v5.py` and can be edited there.
 
-**Note:** In the greater Kampala master plan, Bugolobi is anticipated to fully become a wastewater treatment plant with no trucks dumping faecal sludge there. The 2008 Kampala sanitation program had considered Kinawataka as a suitable location for a FSTP to serve the eastern side of Kampala. However, a wastewater sreening and grit removal facility was constructed there thereby requiring selection of another area to serve the east side hence adoption of the idea to construct a FSTP in Mukono-Katikolo.
+**Note:** In the Greater Kampala master plan, Bugolobi is expected to become a wastewater treatment plant, with no faecal sludge delivered there. The 2008 Kampala sanitation programme had considered Kinawataka as the site of an FSTP for eastern Kampala. A wastewater screening and grit removal facility was built there instead, so another site was needed, and the idea of an FSTP at Mukono-Katikolo was adopted.
 
 ---
+
+### FSTP Catchment shares
+
+| Plant              | A1    | A2    | B     | C     | D     |
+|--------------------|-------|-------|-------|-------|-------|
+| Lubigi             | 61.0 %| 35.7 %| 27.0 %| 21.3 %| 49.1 %|
+| Bugolobi           | 39.0 %| 64.3 %| 0.00 %| 46.9 %| —     |
+| Nalukolongo        | —     | —     | 40.2 %| 30.6 %| 40.7 %|
+| Kinawataka         | —     | —     | 32.8 %| —     | —     |
+| Busukuma           | —     | —     | —     | 1.2 % | 1.6 % |
+| Kajjansi           | —     | —     | —     | —     | 2.7 % |
+| Mukono-Katikolo    | —     | —     | —     | —     | 5.9 % |
+
+![Share of trips handled by each plant, by scenario](docs/assets/figures/charts/catchment_share.png)
+
+![Scenario A1 catchments](docs/assets/figures/maps/catchment_a1.png)
+
+*Each point is one emptying trip, coloured by the plant it is assigned to.*
+
+![Scenario A2 catchments](docs/assets/figures/maps/catchment_a2.png)
+
+*Each point is one emptying trip, coloured by the plant it is assigned to.*
+
+![Scenario B catchments](docs/assets/figures/maps/catchment_b.png)
+
+*Each point is one emptying trip, coloured by the plant it is assigned to.*
+
+![Scenario C catchments](docs/assets/figures/maps/catchment_c.png)
+
+*Each point is one emptying trip, coloured by the plant it is assigned to.*
+
+![Scenario D catchments](docs/assets/figures/maps/catchment_d.png?v=2)
+
+*Scenario D. With Bugolobi retired, most trips fall to Lubigi and Nalukolongo, and the new plants serve few trips.*
 
 ## Results
 
@@ -101,18 +137,6 @@ Est. haulage cost USD       72274.22      60785.55      52873.14      50560.32  
 ```
 
 </details>
-
-### Catchment shares
-
-| Plant              | A1    | A2    | B     | C     | D     |
-|--------------------|-------|-------|-------|-------|-------|
-| Lubigi             | 61.0 %| 35.7 %| 27.0 %| 21.3 %| 49.1 %|
-| Bugolobi           | 39.0 %| 64.3 %| 0.00 %| 46.9 %| —     |
-| Nalukolongo        | —     | —     | 40.2 %| 30.6 %| 40.7 %|
-| Kinawataka         | —     | —     | 32.8 %| —     | —     |
-| Busukuma           | —     | —     | —     | 1.2 % | 1.6 % |
-| Kajjansi           | —     | —     | —     | —     | 2.7 % |
-| Mukono-Katikolo    | —     | —     | —     | —     | 5.9 % |
 
 ### Distance distributions
 
