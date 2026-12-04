@@ -26,7 +26,7 @@ The drivable road network was downloaded from OpenStreetMap using the OSMnx Pyth
 
 ## Key findings
 
-- **5,509** cleaned trips analysed across **5 scenarios**.
+- **5,509** emptying trips happened within the Greater Kampala Metropolitan Area and were analysed across **5 scenarios**.
 - **Circuity is stable.** Mean road/straight-line ratio is 1.30 to 1.37 across scenarios, so roads are roughly 30 to 37 % longer than the straight line.
 - **37.8 % of trips bypassed a nearer plant** in 2015. Lubigi-recorded trips had a 51.7 % bypass rate and account for about 87 % of the excess kilometres.
 - **Routing every trip to the nearest of the two existing plants (A2)** cuts fleet VKT by 15.9 %, with no new infrastructure.
@@ -236,8 +236,6 @@ Scenario comparisons.
 pip install osmnx contextily geopandas networkx matplotlib pandas openpyxl pyproj shapely
 ```
 
-(Or use the exact environment you ran the original analysis in.)
-
 ### Data
 
 The original trip file is the open `trips.xlsx` / `trips.csv` from:
@@ -245,7 +243,7 @@ The original trip file is the open `trips.xlsx` / `trips.csv` from:
 - [openwashdata/fslogisticskampala](https://github.com/openwashdata/fslogisticskampala) (recommended)
 - Supplementary material of Schoebitz et al. (2017)
 
-Place it as `trips.xlsx` (or edit the `--data` argument).
+Place it as `trips.xlsx`.
 
 ### Run
 
