@@ -1,4 +1,4 @@
-# Faecal Sludge Haulage in Greater Kampala Metropolitan Area (GKMA)
+# Road-network analysis of faecal sludge haulage in Greater Kampala Metropolitan Area (GKMA)
 
 **Re-evaluating 2015 emptying trips using real drivable road network under current and planned treatment-plant scenarios**
 
@@ -136,9 +136,9 @@ Per-trip savings relative to A1:
 | Scenario | % of trips improved | Mean saving (improved trips) | Mean saving (all trips) | Mean minutes saved |
 |----------|---------------------|------------------------------|-------------------------|--------------------|
 | A2       | 37.7 %              | 3.46 km                      | 1.31 km                 | 2.2                |
-| B        | 67.1 %              | 4.39 km                      | 2.95 km                 | 3.7                |
+| B        | 63.0 %              | 4.18 km                      | 2.20 km                 | 2.1                |
 | C        | 53.0 %              | 4.65 km                      | 2.47 km                 | 3.5                |
-| D        | 67.3 %              | 5.02 km                      | 3.38 km                 | 4.2                |
+| D        | 44.6 %              | 4.93 km                      | 0.40 km                 | -0.2               |
 
 ---
 ## Figures
@@ -238,7 +238,7 @@ https://github.com/openwashdata/fslogisticskampala
 If you use the code, tables or derived results, please cite both the original paper and this repository:
 
 ```
-Edwin Paul Kyabaggu (2026). Road-network analysis of faecal sludge haulage in Greater Kampala: comparing observed 2015 trips with alternative treatment plant configurations.
+Edwin Paul Kyabaggu (2026). Road-network analysis of faecal sludge haulage in Greater Kampala Metropolitan Area: comparing observed 2015 trips with alternative treatment plant configurations.
 https://github.com/paulepa7/gkma-fsm-haulage-assessment
 ```
 
