@@ -16,7 +16,7 @@ This repository re-runs the same trips on the **actual OpenStreetMap drivable ne
 
 - How much longer real road distances are than straight-line distances (circuity)
 - How often trucks bypassed a nearer plant (and the extra kilometres that created)
-- Fleet vehicle-kilometres (VKT) and estimated haulage cost under five plant configurations, from the observed 2015 pattern to a 2030 master-plan footprint
+- Fleet vehicle-kilometres (VKT) and estimated haulage cost under five plant configurations, from the observed 2015 pattern to a 2030 master-plan footprint target
 
 **5,509** cleaned trips retained  
 **5 scenarios** (observed → optimal existing plants → 2030 masterplan)  
@@ -40,7 +40,7 @@ The original GPS data are openly available (CC-BY) via the [openwashdata/fslogis
 - **Circuity is stable** (~1.34–1.37 mean). The road network is consistently ~35 % longer than the straight line.
 - **37.8 % of trips bypassed a nearer plant** in 2015. Almost all of the excess distance came from Lubigi-recorded trips (52 % bypass rate).
 - Adding the two plants proposed by Schoebitz et al. (Nalukolongo + Kinawataka) already cuts fleet VKT by more than a third.
-- The 2030 configuration (seven plants) yields the lowest distances and cost, with most trips staying under 5 km.
+- The modelled configuration of the 2026 existing functional FSTPs of Lubigi, Bugolobi, Nalukolongo and Busukuma yields the lowest travel distances and cost, with most trips staying under 5 km.
 
 ---
 
@@ -100,9 +100,9 @@ Est. haulage cost USD       72274.22      60785.55      52873.14      50560.32  
 | Plant              | A1    | A2    | B     | C     | D     |
 |--------------------|-------|-------|-------|-------|-------|
 | Lubigi             | 61.0 %| 35.7 %| 27.0 %| 21.3 %| 49.1 %|
-| Bugolobi           | 39.0 %| 64.3 %| 0.00 %| 46.9 %| 0.00 %|
+| Bugolobi           | 39.0 %| 64.3 %| 0.00 %| 46.9 %| —     |
 | Nalukolongo        | —     | —     | 40.2 %| 30.6 %| 40.7 %|
-| Kinawataka         | —     | —     | 32.8 %| —     | 0.00 %|
+| Kinawataka         | —     | —     | 32.8 %| —     | —     |
 | Busukuma           | —     | —     | —     | 1.2 % | 1.6 % |
 | Kajjansi           | —     | —     | —     | —     | 2.7 % |
 | Mukono-Katikolo    | —     | —     | —     | —     | 5.9 % |
@@ -113,9 +113,9 @@ Est. haulage cost USD       72274.22      60785.55      52873.14      50560.32  
 |----------|----------|----------|----------|-----------|----------|--------------|------------------|
 | A1       | 3.05     | 14.38    | 45.98    | 24.6 %    | 27.2 %   | 1.66         | 18.0 %           |
 | A2       | 2.81     | 10.77    | 45.98    | 12.6 %    | 36.3 %   | 1.72         | 20.3 %           |
-| B        | 1.89     | 8.86     | 41.74    | 7.3 %     | 62.8 %   | 1.74         | 23.0 %           |
+| B        | 2.30     | 9.94     | 41.74    | 9.9 %     | 50.1 %   | 1.66         | 19.4 %           |
 | C        | 2.12     | 9.83     | 36.90    | 9.7 %     | 54.5 %   | 1.74         | 21.1 %           |
-| D        | 1.89     | 8.24     | 36.90    | 4.4 %     | 64.1 %   | 1.74         | 23.0 %           |
+| D        | 2.55     | 14.16    | 36.90    | 31.6 %    | 34.9 %   | 1.62         | 16.4 %           |
 
 ---
 
