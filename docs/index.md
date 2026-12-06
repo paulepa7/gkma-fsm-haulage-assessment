@@ -11,7 +11,7 @@ This work builds on the study by [Schoebitz et al. (2017)](https://doi.org/10.33
 
 ## What this is
 
-In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala that delivered sludge to the Lubigi and Bugolobi faecal sludge treatment plants (FSTPs). Schoebitz et al. (2017) analysed service coverage and the potential reduction in haulage distance using **straight-line (Euclidean) distances** under a three-plant configuration taken from the 2008 Kampala sanitation programme.
+In 2015, GPS trackers on faecal-sludge emptying trucks recorded 5,653 emptying events across Greater Kampala that delivered sludge to the Lubigi and Bugolobi faecal sludge treatment plants (FSTPs). Schoebitz et al. (2017) analysed service coverage and the potential reduction in haulage distance using **straight-line (Euclidean) distances** under a three-plant configuration taken from the 2008 Kampala sanitation programme.
 
 This repository re-runs the same trips on the **actual OpenStreetMap drivable network**. It quantifies:
 
