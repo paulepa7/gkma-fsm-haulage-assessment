@@ -10,7 +10,7 @@ This work builds on a study by [Schoebitz et al. (2017)](https://doi.org/10.3390
 
 ## What this is
 
-In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala delivering feacal sludge to Lubigi and Bugolobi faecal sludge treatment plants (FSTPs). Schoebitz et al. (2017) analysed service coverage and assesed the reduction in faecal sludge haulage distance using **straight-line (Euclidean) distances** based on a three plant configurationan adopted from the Kampala sanitation program report developed by Fichtner Water & Transportation in association with M&E Associates in 2008.
+In 2015, GPS trackers on faecal-sludge trucks recorded 5,653 emptying events across Greater Kampala delivering feacal sludge (FS) to Lubigi and Bugolobi faecal sludge treatment plants (FSTPs). Schoebitz et al. (2017) analysed service coverage and assesed the reduction in faecal sludge haulage distance using **straight-line (Euclidean) distances** based on a three plant configurationan adopted from the Kampala sanitation program report developed by Fichtner Water & Transportation in association with M&E Associates in 2008.
 
 This repository re-runs the same trips on the **actual OpenStreetMap drivable network**. It quantifies:
 
@@ -29,10 +29,10 @@ The drivable road network was downloaded from OpenStreetMap using the OSMnx Pyth
 - **5,509** emptying trips happened within the Greater Kampala Metropolitan Area and were analysed across **5 scenarios**.
 - **Circuity is stable.** Mean road/straight-line ratio is 1.30 to 1.37 across scenarios, so roads are roughly 30 to 37 % longer than the straight line.
 - **37.8 % of trips bypassed a nearer plant** in 2015. Lubigi-recorded trips had a 51.7 % bypass rate and account for about 87 % of the excess kilometres.
-- **Routing every trip to the nearest of the two existing plants (A2)** cuts fleet VKT by 15.9 %, with no new infrastructure.
-- **The vision of Schoebitz et al. (Scenario B)** cuts fleet VKT by about 26.8 %.
-- **The approximate 2026 operating configuration (Scenario C)** gives the lowest travel distance and cost: −30 % VKT, and 54.5 % of trips in this scenario were under 5 km.
-- **The 2030 master plan (D)** gives only −4.9 % VKT against scenario A1 , and is 11 % worse than simply routing to the nearest existing plant (A2). This raises the need to consider complementary decentralised collection arrangements, including faecal sludge transfer stations, alongside opportunities for expanding sewerage connections in suitable urban areas.
+- **Routing every trip to the nearest of the two existing plants (Scenario A2)** cuts fleet VKT by 15.9 %, with no new infrastructure.
+- **The vision of Schoebitz et al. (Scenario B)** having FSTPs in Lubigi, Nakukolongo and Kinawataka cuts fleet VKT by about 26.8 %.
+- **The approximate 2026 operating configuration (Scenario C)**, comprising the original Lubigi and Bugolobi FSTPs alongside the additional Nalukolongo and Busukuma FSTPs, delivers the best overall haulage performance. It records the lowest mean road distance (5.74 km), the lowest estimated haulage cost (UGX 187.1 million) and a 30.0% reduction in one-way fleet vehicle-kilometres (VKT) relative to the recorded 2015 disposal assignments (A1). It should also be noted that about 54.5% of trips are within 5 km of their assigned facility. The allocation results show that Bugolobi receives the largest share of trips (46.9%), while Nalukolongo handles 30.6%, making it the most significant of the additional facilities. This modelled configuration highlights how strategically locating planned FSTPs can improve haulage efficiency within GKMA.
+- **The 2030 master plan (Scenario D)**, comprising Lubigi, Nalukolongo, Busukuma, Kajjansi and Mukono-Katikolo, performs less favourably than the approximate 2026 operating configuration. The mean road distance increases from 5.74 km to 7.81 km, while one-way fleet VKT increases by approximately 36.0% and estimated haulage costs rise from UGX 187.1 million to UGX 254.3 million. Although Scenario D achieves a 4.9% reduction in VKT relative to the recorded 2015 disposal assignments (A1), it results in 13.1% higher VKT than assigning trips to the nearest of the two original facilities (A2). The results raise questions about whether the proposed master plan configuration without FS delivery to Bugolobi will improve haulage efficiency over the current 2026 operational arrangement. They also point to the need to consider complementary decentralised collection arrangements, particularly strategically located faecal sludge transfer stations, alongside opportunities to expand sewerage connections in suitable urban areas.
 
 ![Linear Distance vs Road Distance](docs/assets/figures/charts/linear_vs_road.png)
 
